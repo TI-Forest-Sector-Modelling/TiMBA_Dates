@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: Default TiMBA input and output data
+message: "..."
+type: data
+authors:
+  - country: DE
+    city: Hamburg
+    name: TI-FSM
+    email: wf-timba@thuenen.de
+    address: Leuschnerstraße 91
+    post-code: '21031'
+identifiers:
+  - type: doi
+    value: ''
+    description: 'Zenodo Archive'
+repository-code: 'https://github.com/TI-Forest-Sector-Modelling/TiMBA_Dates'
+abstract: |-
+  TiMBA Dates ...
+keywords:
+  - research data
+  - Forest sector model
+  - wood markets
+license: CC-BY-4.0
+message: If you use data from this repository, please cite it using the metadata from the project specific file.
+version: 1.0.0
+date-released: '2026-12-17'

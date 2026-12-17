@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: Default TiMBA input and output data
+message: "..."
+type: data
+authors:
+  - given-names: Christian
+    family-names: Morland
+    email: christian.morland@thuenen.de
+    affiliation: Thünen Institue of Forestry
+    orcid: 'https://orcid.org/0000-0001-6600-570X'
+  - given-names: Franziska
+    family-names: Schier
+    email: Franziska.Schier@thuenen.de
+    affiliation: Thünen Institue of Forestry
+    orcid: 'https://orcid.org/0000-0002-3378-1371'
+  - given-names: Julia
+    family-names: Tandetzki
+    email: julia.tandetzki@thuenen.de
+    affiliation: Thünen Institue of Forestry
+    orcid: 'https://orcid.org/0000-0002-0630-9434'
+  - given-names: Tomke
+    family-names: Honkomp
+    email: tomke.honkomp@thuenen.de
+    affiliation: Thünen Institue of Forestry
+    orcid: 'https://orcid.org/0000-0002-6719-0190'
+identifiers:
+  - type: doi
+    value: ''
+    description: 'Zenodo Archive'
+repository-code: 'https://github.com/TI-Forest-Sector-Modelling/TiMBA_Dates'
+abstract: 
+keywords:
+  - research
+  - Forest sector model
+  - wood markets
+license: CC-BY-4.0
+message: If you use this dataset, please cite it using the metadata from this file.
+version: 1.0.0
+date-released: '2026-12-17'

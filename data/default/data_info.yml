@@ -1,0 +1,45 @@
+
+# Dataset identification
+name: Default
+title: "Default input and output data for TiMBA"
+description: 
+
+# Dataset version
+version: vx.x.x
+release_date: 2026-12-17
+
+# software compatibility
+TiMBA:
+  version: v1.4.2
+  repository: "https://github.com/USERNAME/my-package"
+
+# Data references
+input:
+  path: input/
+  description: "Input data with default scenario xlsx"
+
+output:
+  path: output/
+  description: "Reference output data for TiMBA"
+
+# Zenodo archive
+zenodo:
+  doi: ""
+  concept_doi: ""
+
+# Licensing
+license: CC-BY-4.0
+
+authors:
+- TI-FSM
+- Christian Morland
+- Franziska Schier
+- Julia Tandetzki
+- Tomke Honkomp
+
+keywords:
+  - research data
+  - Forest sector model
+  - wood markets
+  - TiMBA input-data
+  - TiMBA output-data
