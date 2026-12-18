@@ -5,13 +5,13 @@ title: "Default input and output data for TiMBA"
 description: 
 
 # Dataset version
-version: vx.x.x
-release_date: 2026-12-17
+version: default-v1.0.1
+release_date: 2026-12-18
 
 # software compatibility
 TiMBA:
   version: v1.4.2
-  repository: "https://github.com/USERNAME/my-package"
+  repository: "https://github.com/TI-Forest-Sector-Modelling/TiMBA"
 
 # Data references
 input:
@@ -24,8 +24,8 @@ output:
 
 # Zenodo archive
 zenodo:
-  doi: ""
-  concept_doi: ""
+  doi: "10.5281/zenodo.25331456"
+  concept_doi: "10.5281/zenodo.25331455"
 
 # Licensing
 license: CC-BY-4.0

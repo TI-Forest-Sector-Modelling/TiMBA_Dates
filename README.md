@@ -15,14 +15,20 @@ datasets/
 │   ├── TiMBA_Input/
 │   ├── TiMBA_Output/
 │   └── data-info.yaml
+│   └── CHANGELOG.md
+│   └── README.md
 ├── project1/
 │   ├── TiMBA_Input/
 │   ├── TiMBA_Output/
 │   └── data-info.yaml
+│   └── CHANGELOG.md
+│   └── ProjectREADME.md
 └── project2/
 │   ├── TiMBA_Input/
 │   ├── TiMBA_Output/
 │   └── data-info.yaml
+│   └── CHANGELOG.md
+│   └── ProjectREADME.md
 ```
 
 ## Versions

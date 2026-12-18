@@ -11,7 +11,7 @@ authors:
     post-code: '21031'
 identifiers:
   - type: doi
-    value: ''
+    value: '10.5281/zenodo.25331455'
     description: 'Zenodo Archive'
 repository-code: 'https://github.com/TI-Forest-Sector-Modelling/TiMBA_Dates'
 abstract: |-
@@ -22,5 +22,5 @@ keywords:
   - wood markets
 license: CC-BY-4.0
 message: If you use data from this repository, please cite it using the metadata from the project specific file.
-version: 1.0.0
-date-released: '2026-12-17'
+version: default-v1.0.1
+date-released: '2026-12-18'
